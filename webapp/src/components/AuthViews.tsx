@@ -358,11 +358,6 @@ export default function AuthViews(props: AuthViewsProps) {
             {passkeyBusy ? t('txt_logging_in') : t('txt_login_with_passkey')}
           </button>
           <p id="passkey-login-help" className="field-help">{t('txt_two_step_passkeys_help')}</p>
-          <div className="or">{t('txt_or')}</div>
-          <button type="button" className="btn btn-secondary full" onClick={props.onGotoRegister} disabled={loginBusy || passkeyBusy}>
-            <UserPlus size={16} className="btn-icon" />
-            {t('txt_create_account')}
-          </button>
             </>
           )}
         </form>
