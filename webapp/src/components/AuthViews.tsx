@@ -361,6 +361,5 @@ export default function AuthViews(props: AuthViewsProps) {
             </>
           )}
         </form>
-    </div>
   );
 }
